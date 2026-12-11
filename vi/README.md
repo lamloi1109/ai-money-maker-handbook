@@ -1,6 +1,6 @@
 # Mục lục bản tiếng Việt
 
-🌐 [Về trang chính tiếng Việt](../README_vi.md)
+🌐 [Về trang chính](../README.md)
 
 Đây là bản dịch tiếng Việt của hai loạt bài trong repo. Bản gốc tiếng Trung vẫn nằm ở các thư mục `程序员的副业赚钱宝典/` và `创业者早期的烦恼树洞/`. Nhiều chương nói về thị trường Trung Quốc (WeChat, Douyin, Xiaohongshu, Xianyu...), nên các nền tảng, giá tiền (¥) và quy định trong bài là của Trung Quốc.
 
