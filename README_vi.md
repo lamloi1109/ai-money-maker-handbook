@@ -3,6 +3,8 @@
 🌐 [中文](README.md) | [English](README_en.md) | [日本語](README_jp.md) | [한국어](README_kr.md) | **Tiếng Việt**
 
 > Đây là bản tiếng Việt của [README.md](README.md). Các bài viết bên ngoài trong danh sách bên dưới vẫn là bài gốc tiếng Trung.
+>
+> 📚 Bản dịch tiếng Việt đầy đủ của tất cả các chương nằm trong thư mục `vi/`, xem [Mục lục bản tiếng Việt](vi/README.md).
 
 ## Cách đóng góp
 Chào mừng mọi người đóng góp các ví dụ về kiếm tiền bằng AI, có thể là bài viết, trang web, blog, tweet và nhiều dạng khác.
@@ -65,6 +67,8 @@ Lượng truy cập từ mạng xã hội tự làm nội dung (tự truyền th
 31. [Tham lam dài hạn: xây dựng uy tín kinh doanh dựa trên sự chính trực](https://juejin.cn/post/7574584245152399411)
 
 # Tổng hợp loạt bài "Bảo điển kiếm tiền tay trái của lập trình viên"
+Các chương mới nhất (xem toàn bộ trong [Mục lục bản tiếng Việt](vi/README.md)):
+
 1. [Chương 443: Xây công cụ hỗ trợ sáng tạo hình ảnh và bài viết bằng AI để thu phí thuê bao](vi/so-tay-kiem-tien-cho-lap-trinh-vien/ch0443.md)
 2. [Chương 444: Cài đặt hộ OpenClaw và Claude Code để thu phí dịch vụ](vi/so-tay-kiem-tien-cho-lap-trinh-vien/ch0444.md)
 3. [Chương 445: Xây trang web giao nhận hàng hóa quốc tế để kiếm chênh lệch giá và phí dịch vụ](vi/so-tay-kiem-tien-cho-lap-trinh-vien/ch0445.md)
